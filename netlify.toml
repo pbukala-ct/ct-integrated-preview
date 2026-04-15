@@ -1,3 +1,8 @@
+[build]
+  base    = "integrated-preview"
+  command = "yarn build"
+  publish = "public"
+
 [[redirects]]
   from = "/*"
   to = "/index.html"
